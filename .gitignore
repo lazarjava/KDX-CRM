@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/
+logs/
+backups/
+private_media/
+staticfiles/
+.coverage
+server.txt
+online-backups/
